@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-09T09:19:49.010590Z",
-  "sep_pfu": 0.238,
-  "kp_index": 1.33,
+  "timestamp": "2026-12-10T02:16:57.303950Z",
+  "sep_pfu": 0.247,
+  "kp_index": 2.33,
   "forbush_pct": 0,
   "sw_speed_kms": 400.0,
   "sw_pressure_npa": 2.0,
-  "euv_sfu": 121.0,
-  "lyman_alpha_uwcm2": 0.7999,
+  "euv_sfu": 119.0,
+  "lyman_alpha_uwcm2": 0.7992,
   "history": [
     {
       "timestamp": "2026-04-12T09:38:28.018916Z",
@@ -11938,6 +11938,58 @@
         "max": 0.7999,
         "min": 0.7999,
         "avg": 0.7999,
+        "count": 1
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "sep_pfu": {
+        "current": 0.247,
+        "max": 0.247,
+        "min": 0.247,
+        "avg": 0.247,
+        "count": 1
+      },
+      "kp_index": {
+        "current": 2.33,
+        "max": 2.33,
+        "min": 2.33,
+        "avg": 2.33,
+        "count": 1
+      },
+      "forbush_pct": {
+        "current": 0,
+        "max": 0,
+        "min": 0,
+        "avg": 0,
+        "count": 1
+      },
+      "sw_speed_kms": {
+        "current": 400.0,
+        "max": 400.0,
+        "min": 400.0,
+        "avg": 400.0,
+        "count": 1
+      },
+      "sw_pressure_npa": {
+        "current": 2.0,
+        "max": 2.0,
+        "min": 2.0,
+        "avg": 2.0,
+        "count": 1
+      },
+      "euv_sfu": {
+        "current": 119.0,
+        "max": 119.0,
+        "min": 119.0,
+        "avg": 119.0,
+        "count": 1
+      },
+      "lyman_alpha_uwcm2": {
+        "current": 0.7992,
+        "max": 0.7992,
+        "min": 0.7992,
+        "avg": 0.7992,
         "count": 1
       }
     }
