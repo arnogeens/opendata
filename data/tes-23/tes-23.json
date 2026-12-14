@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-13T10:06:25.103476Z",
+  "timestamp": "2026-12-14T10:53:11.680532Z",
   "date": "2026-12-13",
-  "sep_pfu": 0.223,
+  "sep_pfu": 0.234,
   "kp_index": 0.67,
-  "forbush_pct": 0,
+  "forbush_pct": 0.0,
   "triggered": false,
   "event_type": null,
   "event_label": null,
-  "seed": 1797156385,
+  "seed": 1797245591,
   "history": [
     {
       "timestamp": "2026-04-12T09:50:51.584131Z",
@@ -2800,6 +2800,17 @@
       "event_type": null,
       "event_label": null,
       "seed": 1797156385
+    },
+    {
+      "timestamp": "2026-12-14T10:53:11.680532Z",
+      "date": "2026-12-13",
+      "sep_pfu": 0.234,
+      "kp_index": 0.67,
+      "forbush_pct": 0.0,
+      "triggered": false,
+      "event_type": null,
+      "event_label": null,
+      "seed": 1797245591
     }
   ]
 }
